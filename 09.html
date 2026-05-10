@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>属性</title>
+</head>
+<body>
+  <p id="p_id" class="p_class">
+    属性にはエレメントのプロパティとして簡単にアクセスできます。
+  </p> 
+  
+  <p>
+    <a id="link" href="https://zenn.dev/ojk" target="_blank" rel="noopener">
+        <img src="https://github.com/ojk.png" alt="画像" width="200">
+    </a>
+  </p>
+
+  <p class="p_class" style="color: rgb(169, 31, 31); border: solid 1px navy">
+    style属性の扱いにはちょっとした決まりごとがあります。
+  </p>
+
+  <script src="09.js"></script>
+  <style>
+    .p_class {
+      color:lavender;
+      background-color: gold;
+    }
+
+    .mystyle {
+      color: lavender;
+      background-color: royalblue;
+    }
+
+    .basestyle {
+      padding: 10px;
+      border: dotted 3px yellowgreen
+    }
+  </style>
+</body>
+</html>

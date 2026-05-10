@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スライドショー</title>
+    <link rel="stylesheet" href="11.css">
+    <style>
+        body {
+            background-color:black;
+        }
+        #slideshow {
+            width: 600px;
+            margin: 50px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+        }
+        img{
+            width: 400px;
+            height: 400px;
+            border: solid 1px gray;
+            margin: 0 20px;
+        }
+        i{
+            color: lightgray;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div id="slideshow">
+        <span class="arrow leftArrow"></span>
+        <div id="photo">
+            <img id="main">
+
+        </div>
+        <span class="arrow rightArrow"></span>
+    </div>
+
+    <script src="11.js"></script>
+</body>
+</html>
